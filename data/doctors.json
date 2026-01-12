@@ -1,0 +1,92 @@
+[
+  {
+    "doctor_id": "D001",
+    "name": "Dr. Rajesh Kumar",
+    "department": "Cardiology",
+    "hospital": "Apollo Hospital",
+    "city": "Bangalore",
+    "experience": "15 years",
+    "qualifications": "MBBS, MD Cardiology"
+  },
+  {
+    "doctor_id": "D002",
+    "name": "Dr. Priya Sharma",
+    "department": "ENT",
+    "hospital": "Fortis Hospital",
+    "city": "Bangalore",
+    "experience": "12 years",
+    "qualifications": "MBBS, MS ENT"
+  },
+  {
+    "doctor_id": "D003",
+    "name": "Dr. Amit Patel",
+    "department": "Neurology",
+    "hospital": "Max Healthcare",
+    "city": "Bangalore",
+    "experience": "10 years",
+    "qualifications": "MBBS, DM Neurology"
+  },
+  {
+    "doctor_id": "D004",
+    "name": "Dr. Meena Iyer",
+    "department": "General Medicine",
+    "hospital": "Aster CMI Hospital",
+    "city": "Bangalore",
+    "experience": "18 years",
+    "qualifications": "MBBS, MD Internal Medicine"
+  },
+  {
+    "doctor_id": "D005",
+    "name": "Dr. Suresh Reddy",
+    "department": "Orthopedics",
+    "hospital": "Manipal Hospital",
+    "city": "Bangalore",
+    "experience": "14 years",
+    "qualifications": "MBBS, MS Orthopedics"
+  },
+  {
+    "doctor_id": "D006",
+    "name": "Dr. Kavitha Nair",
+    "department": "Gynecology",
+    "hospital": "Cloudnine Hospital",
+    "city": "Bangalore",
+    "experience": "11 years",
+    "qualifications": "MBBS, MS OBG"
+  },
+  {
+    "doctor_id": "D007",
+    "name": "Dr. Arjun Malhotra",
+    "department": "Dermatology",
+    "hospital": "Columbia Asia Hospital",
+    "city": "Bangalore",
+    "experience": "9 years",
+    "qualifications": "MBBS, MD Dermatology"
+  },
+  {
+    "doctor_id": "D008",
+    "name": "Dr. Sneha Kulkarni",
+    "department": "Pediatrics",
+    "hospital": "Narayana Health",
+    "city": "Bangalore",
+    "experience": "8 years",
+    "qualifications": "MBBS, MD Pediatrics"
+  },
+  {
+    "doctor_id": "D009",
+    "name": "Dr. Vinod Menon",
+    "department": "Gastroenterology",
+    "hospital": "Fortis Hospital",
+    "city": "Bangalore",
+    "experience": "17 years",
+    "qualifications": "MBBS, DM Gastroenterology"
+  },
+  {
+    "doctor_id": "D010",
+    "name": "Dr. Latha Srinivasan",
+    "department": "Endocrinology",
+    "hospital": "Sakra World Hospital",
+    "city": "Bangalore",
+    "experience": "14 years",
+    "qualifications": "MBBS, DM Endocrinology"
+  }
+]
